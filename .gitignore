@@ -9,7 +9,5 @@ node_modules
 .next
 
 # amplify
-.env
-.env.*
 !.env.example
-/.vscode/
+config.bat
